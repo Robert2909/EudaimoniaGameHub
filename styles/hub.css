@@ -1,0 +1,79 @@
+/* styles/hub.css — Light Minimalist */
+
+.hub-section {
+  margin-bottom: 2.5rem;
+}
+
+.hub-intro h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+  color: #0F172A;
+}
+
+.hub-intro p {
+  font-size: 1rem;
+  max-width: 720px;
+  color: #64748B;
+}
+
+/* Card grid */
+.hub-games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Game cards */
+.game-card {
+  padding: 1.5rem;
+  border-radius: 16px;
+
+  background: #FFFFFF;
+  border: 1px solid rgba(0,0,0,0.06);
+
+  box-shadow:
+    0 3px 12px rgba(0,0,0,0.06),
+    0 1px 3px rgba(0,0,0,0.04);
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  transition: 0.25s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 8px 24px rgba(0,0,0,0.08),
+    0 2px 6px rgba(0,0,0,0.04);
+}
+
+.game-card h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #0F172A;
+}
+
+.game-card p {
+  color: #64748B;
+  line-height: 1.5;
+}
+
+/* Button */
+.btn-primary {
+  padding: 0.65rem 1.4rem;
+  border-radius: 12px;
+
+  background: #2563EB;
+  color: #FFFFFF;
+
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 3px 12px rgba(37, 99, 235, 0.28);
+}
+
+.btn-primary:hover {
+  background: #1D4ED8;
+}

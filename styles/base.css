@@ -1,0 +1,24 @@
+/* styles/base.css — White Modern Theme */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #F8FAFC; /* fondo blanco suave */
+  color: #1E293B; /* texto principal */
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: 0.25s ease;
+}
